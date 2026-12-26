@@ -1,5 +1,5 @@
 # paper
-i project about paper
+a project about paper
 click on the file
 
 look at the file
